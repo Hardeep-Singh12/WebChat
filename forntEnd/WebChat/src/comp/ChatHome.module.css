@@ -1,0 +1,63 @@
+.main{
+  display: flex;
+  justify-content: center;
+ 
+  height: 675px;
+  background-color: #1a0f2c; 
+  color: lightgray;
+}
+.sideBar{
+  width: 300px;
+  background-color: rgb(23, 1, 50);
+  height: 676px;
+ text-transform: capitalize;
+ line-height: 42px;
+ display: flex  ;
+ flex-direction: column;
+ justify-content: space-between;
+
+}
+.chatRoom{
+  width: 100%;
+
+}
+.mss{
+  background: #007AFF;
+  text-transform: capitalize;
+  margin: 20px;  
+  border-radius: 9px; 
+  width: fit-content;
+  font-size: 24px;
+  padding: 1px 20px;
+
+}
+.btn{
+  padding: 10px 20px ;
+  font-size: 18px;
+  color: white;
+  background-color: #007AFF;
+  margin-left: 12px;
+}
+.messArea{
+ overflow-y: scroll;
+  scrollbar-width: none;   /* Firefox */
+  -ms-overflow-style: none;
+  height: 87%;
+  border: 1px solid #5a2d8c;;
+}
+.messInput{
+  font-size: 22px;
+  padding: 10px;
+}
+.messInput input{
+
+  font-size: 22px;
+   margin: 12px;
+  color: darkblue;
+  width: 85%;
+  padding:  10px 20px;
+}
+.messInput button{
+  font-size: 22px;
+  padding:10px 20px ;
+}

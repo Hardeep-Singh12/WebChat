@@ -1,0 +1,11 @@
+.footerContanir{
+  display: flex;
+   padding: 20px;
+  justify-content: space-evenly;
+  color: white;
+  background-color: rgb(23, 1, 50);
+}
+.oneSesion{
+ 
+  list-style-type: none;
+}

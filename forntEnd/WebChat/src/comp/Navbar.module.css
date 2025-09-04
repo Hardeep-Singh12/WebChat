@@ -1,0 +1,48 @@
+.navbar{
+  height: 40px;
+  width: auto;
+  font-size: 28px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: rgb(23, 1, 50);
+  color:rgb(189, 188, 188);
+    border-bottom: 1px solid #5a2d8c;
+}
+.logo{
+  font-size: 38px;
+  font-family: 'Archivo';
+  font-weight: 500;
+  font-style: italic;
+  background-color:rgb(23, 1, 50) ;
+}
+.btn{
+  font-size: 22px;
+  padding: 8px 17px; 
+ color:rgb(226, 226, 226);
+  background: linear-gradient(15deg, #f59e0b, #d3438b, blueviolet);
+}
+.btn:hover{
+  border: #d3438b solid 2px;
+  font-size: 24px;
+  transition: ease-in-out;
+}
+.link{
+
+ display: flex;
+ align-items: center;
+  gap: 30px;
+  align-content: center;
+
+}
+.navLink {
+    background-color: rgb(23, 1, 50);
+
+  color:rgb(189, 188, 188);
+  font-size: 22px;
+  text-decoration: none;
+}
+.line{
+  color: red;
+}
+
